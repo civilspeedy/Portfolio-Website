@@ -1,0 +1,40 @@
+{
+    "$schema": "./education_history.schema.json",
+    "education_history": [
+        {
+            "name": "Bournemouth University",
+            "date": {
+                "start": "09-2021",
+                "end": "06-2024"
+            },
+            "sub_name": "BSc Software Engineering (Hons)",
+            "overall": "2:1",
+            "standout": "Dissertation: 1st",
+            "units": [
+                "Ubiquitous Computing",
+                "Applications Principles of Programming",
+                "Advanced Development",
+                "Software Quality and Testing",
+                "System Design",
+                "Data and Databases",
+                "Networks and Cybersecurity",
+                "Infrastructure Strategy",
+                "Project Management and Teamwork"
+            ]
+        },
+        {
+            "name": "A-Levels",
+            "date": {
+                "start": "09-2019",
+                "end": "09-2021"
+            },
+            "sub_name": "",
+            "standout": "",
+            "units": [
+                "Media Studies - A*",
+                "Computer Science - A",
+                "Photography - B"
+            ]
+        }
+    ]
+}

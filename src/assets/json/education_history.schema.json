@@ -1,0 +1,60 @@
+{
+    "type": "object",
+    "properties": {
+        "$schema": {
+            "type": "string"
+        },
+        "education_history": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "name": {
+                        "type": "string",
+                        "description": "School, university or training provider name"
+                    },
+                    "sub_name": {
+                        "type": "string",
+                        "description": "Qualification or course name (e.g. degree, diploma)"
+                    },
+                    "date": {
+                        "type": "object",
+                        "properties": {
+                            "start": {
+                                "type": "string",
+                                "pattern": "^(0[1-9]|1[0-2])-\\d{4}$",
+                                "description": "Start date in MM-YYYY format"
+                            },
+                            "end": {
+                                "type": "string",
+                                "pattern": "^(0[1-9]|1[0-2])-\\d{4}$",
+                                "description": "End date in MM-YYYY format"
+                            }
+                        },
+                        "required": ["start", "end"],
+                        "additionalProperties": false
+                    },
+                    "overall": {
+                        "type": "string",
+                        "description": "Overall grade or classification achieved"
+                    },
+                    "standout": {
+                        "type": "string",
+                        "description": "Standout achievement worth highlighting"
+                    },
+                    "units": {
+                        "type": "array",
+                        "items": {
+                            "type": "string"
+                        },
+                        "description": "List of units, modules or subjects studied"
+                    }
+                },
+                "required": ["name", "sub_name", "date", "units"],
+                "additionalProperties": false
+            }
+        }
+    },
+    "required": ["education_history"],
+    "additionalProperties": false
+}
