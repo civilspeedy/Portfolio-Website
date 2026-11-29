@@ -38,9 +38,20 @@
                 "Cyber Essentials",
                 "AWS",
                 "Gitlab",
-                "Jira"
+                "Jira",
+                "TypeScript",
+                "GoLang"
             ],
             "description": "I supported ISO 27001, SOC 2, and Cyber Essentials certification efforts while maintaining security posture using Wiz, Google SecOps, Tenable Nessus and Snyk. I conducted audits across AWS, GCP, platforms, endpoints, applications, and firewalls. Performed code inspections, and collaborated with developers in Golang, TypeScript, and Node.js environments."
+        },
+        {
+            "title": "Travel Break",
+            "company": "Thailand, Vietnam and Japan",
+            "date": { "start": "06-2025", "end": "11-2025" },
+            "logo_url": "",
+            "url": "",
+            "key_skills": [],
+            "description": ""
         },
         {
             "title": "Data Centre Sales Specialist",

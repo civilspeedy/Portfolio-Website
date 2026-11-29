@@ -20,6 +20,7 @@ export function App(): JSX.Element {
                     display: 'flex',
                     flexDirection: 'column',
                     gap: 10,
+                    zIndex: 0,
                 }}
             >
                 <IconButton
