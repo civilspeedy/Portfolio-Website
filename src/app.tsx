@@ -1,6 +1,6 @@
 import type { JSX } from 'preact/jsx-runtime';
 import './index.css';
-import { page, setPage, theme, toggleTheme } from './signals';
+import { currentPage, pageMap, setPage, theme, toggleTheme } from './signals';
 import IconButton from './components/buttons/IconButton';
 
 const GITHUB = 'https://github.com/civilspeedy';
@@ -10,6 +10,7 @@ const openLink = (link: string): void => {
 };
 
 export function App(): JSX.Element {
+    const PageComponent = pageMap[currentPage.value];
     return (
         <>
             <div
@@ -40,7 +41,7 @@ export function App(): JSX.Element {
                 />
             </div>
 
-            <> {page}</>
+            <PageComponent />
         </>
     );
 }

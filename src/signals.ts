@@ -1,7 +1,7 @@
 import { Signal, signal } from '@preact/signals';
+import type { JSX } from 'preact/jsx-runtime';
 import Home from './Pages/Home';
 import CareerHistory from './Pages/CareerHistory';
-import type { Page } from './types';
 
 /**
  * Signal for representing theme state. `false` is dark, `true` is light.
@@ -34,13 +34,16 @@ const updateCSS = (): void => {
     document.documentElement.setAttribute(THEME_ATTR, themeFromBool());
 };
 
-export const page = signal(Home());
+export type PageName = 'Home' | 'Career History';
 
-export const pageMap = {
-    Home: Home(),
-    'Career History': CareerHistory(),
+/** Page components, rendered by App based on `currentPage`. */
+export const pageMap: Record<PageName, () => JSX.Element> = {
+    Home,
+    'Career History': CareerHistory,
 };
 
-export const setPage = (pageName: Page): void => {
-    page.value = pageMap[pageName];
+export const currentPage: Signal<PageName> = signal('Home');
+
+export const setPage = (pageName: PageName): void => {
+    currentPage.value = pageName;
 };
