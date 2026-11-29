@@ -1,6 +1,7 @@
 import { Signal, signal } from '@preact/signals';
 import Home from './Pages/Home';
 import CareerHistory from './Pages/CareerHistory';
+import type { Page } from './types';
 
 /**
  * Signal for representing theme state. `false` is dark, `true` is light.
@@ -39,11 +40,11 @@ const updateCSS = (): void => {
 
 export const page = signal(Home());
 
-const pageMap = {
+export const pageMap = {
     Home: Home(),
     'Career History': CareerHistory(),
 };
 
-export const setPage = (pageName: string): void => {
+export const setPage = (pageName: Page): void => {
     page.value = pageMap[pageName];
 };

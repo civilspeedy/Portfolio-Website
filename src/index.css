@@ -231,6 +231,153 @@ body {
 }
 
 /* =================================================================
+   Apple UI Icon Component Styles
+   =================================================================== */
+
+/* Standalone Glass Icon */
+.liquid-glass-icon,
+.glass-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-primary);
+    filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.1));
+    transition: all 0.3s cubic-bezier(0.25, 1, 0.5, 1);
+    width: 25%;
+    height: auto;
+}
+
+.liquid-glass-icon:hover,
+.glass-icon:hover {
+    color: var(--apple-blue);
+    filter: drop-shadow(0 4px 12px rgba(0, 113, 227, 0.3));
+    transform: scale(1.05);
+}
+
+/* Glass Icon Button / Container (Squircle / Circular App Icon / Toolbar Button style) */
+.liquid-glass-icon-btn,
+.glass-icon-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    background: var(--glass-bg-secondary);
+    backdrop-filter: var(--glass-blur);
+    -webkit-backdrop-filter: var(--glass-blur);
+    border: 1px solid var(--glass-border-light);
+    border-radius: 14px;
+    color: var(--text-primary);
+    box-shadow: var(--glass-shadow);
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s cubic-bezier(0.25, 1, 0.5, 1);
+    text-decoration: none;
+}
+
+.liquid-glass-icon-btn::before,
+.glass-icon-button::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: linear-gradient(
+        90deg,
+        rgba(255, 255, 255, 0) 0%,
+        var(--glass-highlight) 50%,
+        rgba(255, 255, 255, 0) 100%
+    );
+    pointer-events: none;
+}
+
+.liquid-glass-icon-btn:hover,
+.glass-icon-button:hover {
+    background: var(--glass-bg-primary);
+    border-color: var(--glass-highlight);
+    box-shadow: var(--glass-shadow-hover);
+    transform: translateY(-2px);
+    color: var(--apple-blue);
+}
+
+.liquid-glass-icon-btn:active,
+.glass-icon-button:active {
+    transform: translateY(0);
+    box-shadow: var(--glass-shadow);
+}
+
+/* Circular Icon Button Variant */
+.liquid-glass-icon-btn.rounded-full,
+.glass-icon-button.rounded-full {
+    border-radius: 50%;
+}
+
+/* Standalone Styled Image with Liquid Glass border, shadow, and corner radius */
+.liquid-glass-img,
+.glass-image {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    border-radius: 16px;
+    border: 1px solid var(--glass-border-light);
+    box-shadow: var(--glass-shadow);
+    transition: all 0.3s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.liquid-glass-img:hover,
+.glass-image:hover {
+    box-shadow: var(--glass-shadow-hover);
+    border-color: var(--glass-highlight);
+}
+
+/* Liquid Glass Image Container / Framed Card */
+.liquid-glass-image-card {
+    background: var(--glass-bg-primary);
+    backdrop-filter: var(--glass-blur);
+    -webkit-backdrop-filter: var(--glass-blur);
+    border: 1px solid var(--glass-border-light);
+    border-radius: 24px;
+    padding: 12px;
+    box-shadow: var(--glass-shadow);
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.liquid-glass-image-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: linear-gradient(
+        90deg,
+        rgba(255, 255, 255, 0) 0%,
+        var(--glass-highlight) 50%,
+        rgba(255, 255, 255, 0) 100%
+    );
+    pointer-events: none;
+}
+
+.liquid-glass-image-card img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 14px;
+    border: 1px solid var(--glass-border-dark);
+}
+
+.liquid-glass-image-card:hover {
+    background: var(--glass-bg-secondary);
+    border-color: var(--glass-highlight);
+    box-shadow: var(--glass-shadow-hover);
+    transform: translateY(-2px);
+}
+
+/* =================================================================
    Utility Refractive Shimmer Animation
    =================================================================== */
 @keyframes liquidShimmer {
