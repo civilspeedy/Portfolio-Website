@@ -2,6 +2,7 @@ import type { JSX } from 'preact/jsx-runtime';
 import historyJson from '../assets/json/career_history.json';
 import CareerNode from '../components/CareerNode';
 import type { Job } from '../types';
+import './CareerHistory.css';
 
 export default function CareerHistory(): JSX.Element {
     const sortedHistory = [...historyJson.career_history].sort(

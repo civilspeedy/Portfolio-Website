@@ -58,8 +58,8 @@
     box-shadow: 0 6px 24px rgba(0, 113, 227, 0.4);
 }
 
+/* Text inside a TextButton (Home page menu) */
 #button-text {
-    font-size: 1.25em;
     margin: 0;
     line-height: 1.2;
     font-size: 3em;

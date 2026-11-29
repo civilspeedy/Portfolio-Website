@@ -1,6 +1,5 @@
 import type { JSX } from 'preact/jsx-runtime';
 import type { Job } from '../types';
-import '../index.css';
 
 export default function CareerNode({
     title,
