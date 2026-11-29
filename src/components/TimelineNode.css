@@ -1,0 +1,90 @@
+/* Shared styles for timeline node cards (CareerNode, EducationNode) */
+
+.timeline-node {
+    display: flex;
+    flex-direction: column;
+    padding: 15px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.timeline-node-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.timeline-node-logo {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+    border-radius: 12px;
+}
+
+.timeline-node-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+}
+
+.timeline-node-title {
+    text-align: left;
+    margin: 0;
+    font-size: 1.25rem;
+}
+
+.timeline-node-title a {
+    color: var(--apple-blue);
+    text-decoration: none;
+}
+
+.timeline-node-date {
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    margin: 4px 0 0 0;
+    font-weight: 500;
+}
+
+.timeline-node-section {
+    margin-top: 12px;
+}
+
+.timeline-node-row {
+    display: flex;
+    flex-direction: row;
+    gap: 8px;
+    overflow-x: auto;
+    padding-bottom: 4px;
+}
+
+.timeline-node-row-wrap {
+    display: flex;
+    flex-direction: row;
+    gap: 8px;
+    flex-wrap: wrap;
+    padding-bottom: 4px;
+}
+
+.timeline-node-row-units {
+    margin-top: 8px;
+}
+
+.timeline-node-badge {
+    border-radius: 16px;
+    padding: 4px 10px;
+    font-size: 0.85rem;
+    margin: 0;
+    white-space: nowrap;
+    color: var(--text-primary);
+}
+
+.timeline-node-badge-muted {
+    color: var(--text-secondary);
+}
+
+.timeline-node-description {
+    text-wrap: pretty;
+    color: var(--text-secondary);
+    margin-top: 12px;
+    line-height: 1.5;
+}
