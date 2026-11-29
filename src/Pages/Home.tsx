@@ -4,6 +4,7 @@ import { setPage } from '../signals';
 import content from '../assets/json/content.json';
 import TextButton from '../components/buttons/TextButton';
 import type { Page } from '../types';
+import './Home.css';
 
 export default function Home(): JSX.Element {
     return (

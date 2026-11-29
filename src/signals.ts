@@ -31,11 +31,7 @@ export const getTheme = (): void => {
 };
 
 const updateCSS = (): void => {
-    const themeValue = themeFromBool();
-    const root = document.documentElement;
-    root.setAttribute(THEME_ATTR, themeValue);
-    root.classList.remove('dark', 'light');
-    root.classList.add(themeValue);
+    document.documentElement.setAttribute(THEME_ATTR, themeFromBool());
 };
 
 export const page = signal(Home());
