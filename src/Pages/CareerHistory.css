@@ -7,6 +7,27 @@
     max-width: 1200px;
     margin: 40px auto;
     padding: 20px;
+
+    /* Timeline accent: blue for career history, green for education */
+    --timeline-accent: var(--apple-blue);
+    --timeline-accent-hover: var(--apple-blue-hover);
+    --timeline-glow: rgba(0, 113, 227, 0.4);
+    --timeline-glow-strong: rgba(0, 113, 227, 0.7);
+    --timeline-glow-hover: rgba(0, 113, 227, 0.9);
+}
+
+.timeline-container.timeline-education {
+    --timeline-accent: #34c759;
+    --timeline-accent-hover: #2db24e;
+    --timeline-glow: rgba(52, 199, 89, 0.4);
+    --timeline-glow-strong: rgba(52, 199, 89, 0.7);
+    --timeline-glow-hover: rgba(52, 199, 89, 0.9);
+}
+
+.timeline-toggle {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 60px;
 }
 
 .timeline-vertical-line {
@@ -17,13 +38,13 @@
     width: 4px;
     background: linear-gradient(
         to bottom,
-        var(--apple-blue),
+        var(--timeline-accent),
         var(--glass-border-light),
-        var(--apple-blue)
+        var(--timeline-accent)
     );
     transform: translateX(-50%);
     border-radius: 2px;
-    box-shadow: 0 0 16px rgba(0, 113, 227, 0.4);
+    box-shadow: 0 0 16px var(--timeline-glow);
     pointer-events: none;
 }
 
@@ -68,10 +89,10 @@
 .timeline-dot {
     width: 22px;
     height: 22px;
-    background: var(--apple-blue);
+    background: var(--timeline-accent);
     border: 3px solid var(--glass-highlight);
     border-radius: 50%;
-    box-shadow: 0 0 20px rgba(0, 113, 227, 0.7);
+    box-shadow: 0 0 20px var(--timeline-glow-strong);
     transition:
         transform 0.3s cubic-bezier(0.25, 1, 0.5, 1),
         background-color 0.3s ease;
@@ -79,8 +100,8 @@
 
 .timeline-item:hover .timeline-dot {
     transform: scale(1.35);
-    background: var(--apple-blue-hover);
-    box-shadow: 0 0 25px rgba(0, 113, 227, 0.9);
+    background: var(--timeline-accent-hover);
+    box-shadow: 0 0 25px var(--timeline-glow-hover);
 }
 
 /* Branch connector lines */
@@ -94,7 +115,7 @@
     background: linear-gradient(
         90deg,
         var(--glass-border-light),
-        var(--apple-blue)
+        var(--timeline-accent)
     );
     transform: translateY(-50%);
     pointer-events: none;
@@ -109,7 +130,7 @@
     height: 2px;
     background: linear-gradient(
         90deg,
-        var(--apple-blue),
+        var(--timeline-accent),
         var(--glass-border-light)
     );
     transform: translateY(-50%);
